@@ -1,0 +1,1 @@
+Hardware are devices that can be attached to a bot. Currently, all types of hardware come attached to the robot by default. Each type of hardware has an ID, which is used to call it with an interrupt.
