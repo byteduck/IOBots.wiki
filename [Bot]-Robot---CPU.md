@@ -74,3 +74,6 @@ The first operand's type is described by the least significant four bits of the 
 |0x16|PUSH|Pushes `Src` to the stack.|Src|mem/reg/imm|
 |0x17|POP|Pops from the stack into `Dest`.|Dest|mem/reg|
 |0x18|HLT|Halts the CPU.|
+
+## Interrupts
+Interrupts are called with the `INT` instruction. Interupt 0x0 prints debug info about the robot to the console, and the rest of the interrupts are used to interface with hardware. See the hardware wiki page for more info.
